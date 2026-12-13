@@ -14,7 +14,7 @@ A lightweight CLI utility written in Go to create files along with any missing p
 ### Using `go install`
 
 ```bash
-go install github.com/Elmir-52/mkf@latest
+go install github.com/elmir-52/mkf@latest
 ```
 
 ### OR
@@ -22,7 +22,7 @@ go install github.com/Elmir-52/mkf@latest
 ### Build from Source
 
 ```bash
-git clone https://github.com/Elmir-52/mkf.git
+git clone https://github.com/elmir-52/mkf.git
 cd mkf
 go build -o mkf .
 ```
