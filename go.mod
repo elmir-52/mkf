@@ -1,3 +1,3 @@
-module github.com/Elmir-52/mkf
+module github.com/elmir-52/mkf
 
 go 1.27.1
