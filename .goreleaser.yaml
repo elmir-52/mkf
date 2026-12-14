@@ -56,3 +56,14 @@ release:
     ---
 
     Released by [GoReleaser](https://github.com/goreleaser/goreleaser).
+
+brews:
+  - repository:
+      owner: elmir-52
+      name: homebrew-tap
+      token: "{{ .Env.GITHUB_TOKEN }}"
+    homepage: "https://github.com/elmir-52/mkf"
+    description: "Create files along with missing parent directories"
+    install: |
+      bin.install "mkf"
+
