@@ -11,27 +11,37 @@ A lightweight CLI utility written in Go to create files along with any missing p
 
 ## Installation
 
-### Using `go install`
+### Option 1 (Homebrew — Mac OS and Linux)
+
+```bash
+brew install elmir-52/tap/mkf
+```
+
+### Option 2 (Using `go install`)
 
 ```bash
 go install github.com/elmir-52/mkf@latest
 ```
 
-### OR
+### Option 3 (Build from Source)
 
-### Build from Source
+**Mac OS and Linux**
 
 ```bash
 git clone https://github.com/elmir-52/mkf.git
 cd mkf
 go build -o mkf .
-```
-
-*(Optional)* Move the binary to a directory in your `PATH`:
-
-```bash
 sudo mv mkf /usr/local/bin/
 ```
+
+**Windows**
+
+```bash
+git clone https://github.com/elmir-52/mkf.git
+cd mkf
+go build -o mkf.exe .
+```
+*(On Windows move the executable `mkf.exe` to a folder in your `PATH`.)*
 
 ## Usage
 
